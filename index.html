@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Everyday Edit | Beautiful finds. Everyday prices.</title>
+  <meta name="description" content="Beautiful finds. Everyday prices. Shop fashion, beauty, home, and lifestyle favorites.">
+  <style>
+    :root { --blush:#ead1d2; --cream:#fffaf5; --ink:#463b3b; --champagne:#c9ad8a; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--cream); color:var(--ink); font-family:Georgia,serif; }
+    header { padding:22px 6%; text-align:center; border-bottom:1px solid #eadfda; }
+    .brand { margin:0; letter-spacing:.12em; font-size:clamp(25px,5vw,42px); }
+    .tagline { margin:9px 0 0; font:italic 15px Arial,sans-serif; color:#806d6d; }
+    nav { display:flex; justify-content:center; flex-wrap:wrap; gap:22px; padding:16px; font:13px Arial,sans-serif; letter-spacing:.08em; }
+    nav a { color:var(--ink); text-decoration:none; }
+    .hero { padding:76px 7%; text-align:center; background:linear-gradient(135deg,#f4e6e3,#fffaf5 60%,#eadbd0); }
+    .eyebrow { font:12px Arial,sans-serif; letter-spacing:.2em; text-transform:uppercase; }
+    h2 { font-size:clamp(30px,5vw,48px); font-weight:normal; margin:15px 0; }
+    .hero p { font:16px/1.7 Arial,sans-serif; max-width:560px; margin:0 auto 25px; }
+    .button { display:inline-block; padding:13px 24px; background:var(--ink); color:white; text-decoration:none; font:12px Arial,sans-serif; letter-spacing:.12em; }
+    main { max-width:1100px; margin:auto; padding:52px 6%; }
+    .section-title { text-align:center; font-size:30px; font-weight:normal; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:18px; margin-top:28px; }
+    .tile { min-height:190px; display:flex; align-items:end; padding:22px; background:#f0e2dc; }
+    .tile:nth-child(2) { background:#eadcdb; } .tile:nth-child(3) { background:#eee7dc; } .tile:nth-child(4) { background:#e7dfdf; }
+    .tile h3 { margin:0; font-size:22px; font-weight:normal; }
+    .about { text-align:center; max-width:680px; margin:60px auto; font:15px/1.8 Arial,sans-serif; }
+    footer { padding:30px 6%; text-align:center; background:#f0e5df; font:12px/1.8 Arial,sans-serif; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 class="brand">THE EVERYDAY EDIT</h1>
+    <p class="tagline">Beautiful finds. Everyday prices.</p>
+  </header>
+  <nav aria-label="Main navigation">
+    <a href="#fashion">FASHION</a><a href="#beauty">BEAUTY</a><a href="#home">HOME</a><a href="#lifestyle">LIFESTYLE</a>
+  </nav>
+  <section class="hero">
+    <p class="eyebrow">A thoughtful edit of everyday favorites</p>
+    <h2>Little finds. Lovely living.</h2>
+    <p>Discover stylish, useful finds for your wardrobe, beauty routine, home, and everyday adventures.</p>
+    <a class="button" href="#collections">EXPLORE THE EDIT</a>
+  </section>
+  <main id="collections">
+    <h2 class="section-title">Shop the Edit</h2>
+    <div class="grid">
+      <section class="tile" id="fashion"><h3>Fashion & Accessories</h3></section>
+      <section class="tile" id="beauty"><h3>Beauty Favorites</h3></section>
+      <section class="tile" id="home"><h3>Home Essentials</h3></section>
+      <section class="tile" id="lifestyle"><h3>Lifestyle & Travel</h3></section>
+    </div>
+    <section class="about">
+      <h2 class="section-title">A little about us</h2>
+      <p>The Everyday Edit brings together beautiful, practical finds at approachable prices. We're here to make discovering your next favorite a little easier.</p>
+      <p><strong>Coming soon:</strong> curated product picks and shopping links.</p>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 The Everyday Edit</p>
+    <p>As an affiliate, we may earn from qualifying purchases. This does not affect the price you pay.</p>
+  </footer>
+</body>
+</html>
